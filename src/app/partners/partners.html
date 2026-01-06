@@ -1,0 +1,33 @@
+<section class="partners-hero">
+  <div class="hero-overlay">
+    <h1>Our <span class="cyan-text">Partners</span></h1>
+    <p>You can achieve a very impressive effect by using our animated navbar, which is transparent on start.</p>
+    <button class="btn-sponsor">Become a Sponsor</button>
+  </div>
+</section>
+
+<section class="partners-list">
+  <h3>Below are our Corporate Partners</h3>
+  <div class="table-wrapper">
+    <table>
+      <thead>
+        <tr>
+          <th>Company</th>
+          <th>Trademark</th>
+          <th>Sponsorship</th>
+          <th>Go to Website</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let p of partners">
+          <td class="company-name">{{ p.name }}</td>
+          <td class="logo-cell">
+            <img [src]="p.logo" [alt]="p.name" class="table-logo">
+          </td>
+          <td>{{ p.level }}</td>
+          <td><a [href]="p.site" class="cyan-link">View website</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>

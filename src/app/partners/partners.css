@@ -1,0 +1,117 @@
+/* Partners Hero Section */
+.partners-hero {
+  /* Offset for the fixed navbar so content isn't hidden */
+  margin-top: 80px;
+
+  background: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)),
+              url('/assets/lausEventCenter.jpg');
+  background-size: cover;
+  background-position: center;
+
+  /* Use min-height and padding so text has room to breathe */
+  min-height: 450px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 40px 20px;
+}
+
+.hero-overlay {
+  max-width: 800px;
+}
+
+.hero-overlay h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.hero-overlay p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 25px;
+  opacity: 0.9;
+}
+
+.cyan-text {
+  color: #00ffff;
+}
+
+.btn-sponsor {
+  background: transparent;
+  border: 2px solid #00ffff;
+  color: #00ffff;
+  padding: 14px 30px;
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-sponsor:hover {
+  background: #00ffff;
+  color: black;
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.4);
+}
+
+
+.partners-list {
+  padding: 80px 10%;
+  background-color: #ffffff;
+}
+
+.partners-list h3 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 2.2rem;
+  color: #1a1a1a;
+  font-weight: 700;
+}
+
+.table-wrapper {
+  box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+  border-radius: 12px;
+  overflow: hidden;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 25px;
+  border: 1px solid #f0f0f0;
+  text-align: left;
+}
+
+th {
+  background-color: #fafafa;
+  color: #444;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+
+.table-logo {
+  height: 50px; /* Slightly larger for visibility */
+  width: auto;
+  display: block;
+}
+
+.cyan-link {
+  color: #00a8a8;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.cyan-link:hover {
+  color: #00ffff;
+  text-decoration: underline;
+}
